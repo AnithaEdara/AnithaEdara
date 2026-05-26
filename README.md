@@ -1,14 +1,5 @@
 <div align="center">
 
-```
- ░█████╗░███╗░░██╗██╗████████╗██╗░░██╗░█████╗░
- ██╔══██╗████╗░██║██║╚══██╔══╝██║░░██║██╔══██╗
- ███████║██╔██╗██║██║░░░██║░░░███████║███████║
- ██╔══██║██║╚████║██║░░░██║░░░██╔══██║██╔══██║
- ██║░░██║██║░╚███║██║░░░██║░░░██║░░██║██║░░██║
- ╚═╝░░╚═╝╚═╝░░╚══╝╚═╝░░░╚═╝░░░╚═╝░░╚═╝╚═╝░░╚═╝
-```
-
 ### Backend Engineer · Java & Spring Boot · Building things that actually work
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](linkedin.com/in/anitha-edara-04b3b3286/)
